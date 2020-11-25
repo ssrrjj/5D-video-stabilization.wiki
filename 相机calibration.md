@@ -13,3 +13,4 @@
   <img src="https://render.githubusercontent.com/render/math?math=J=\sum_{i,j}\|x_j-KR(t(j,y_j))R^T(t(i,y_i))K^{-1}x_j\|"/>
 </p>
 <img src="https://latex.codecogs.com/gif.latex?(x_i,x_j)"/>是相邻帧的对应特征点。经过calibration，我们可以把图像数据和陀螺仪数据同步对应。
+
