@@ -13,4 +13,11 @@
   <img src="https://render.githubusercontent.com/render/math?math=J=\sum_{i,j}\|x_j-KR(t(j,y_j))R^T(t(i,y_i))K^{-1}x_j\|"/>
 </p>
 <img src="https://latex.codecogs.com/gif.latex?(x_i,x_j)"/>是相邻帧的对应特征点。经过calibration，我们可以把图像数据和陀螺仪数据同步对应。
-
+<p align="center">
+  <img src="https://render.githubusercontent.com/render/math?math=J=\sum_{i,j}\|x_j-KR(t(j,y_j))R^T(t(i,y_i))K^{-1}x_j\|"/>
+</p>
+<p float="center">
+  <img src="https://github.com/ssrrjj/5D-video-stabilization/blob/main/cc2.png" />
+  <img src="https://github.com/ssrrjj/5D-video-stabilization/blob/main/cc1.png" /> 
+</p>
+上面的两张图展示了calibration前后的效果。红线展示了特征点y方向的位置，蓝线展示了根据旋转矩阵计算的y方向移动。可以看到，作图中由于焦距比实际焦距小，并且没有考虑延迟，视频数据和陀螺仪数据无法对齐，经过calibration，我们可以成功同步这两个数据。
