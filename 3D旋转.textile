@@ -1,0 +1,15 @@
+    我们首先考虑相机只用旋转而没有平移的情形。在t时刻，对于3D场景中的点<img src="https://render.githubusercontent.com/render/math?math=X">，其对应的2D图像坐标为：
+<p align="center">
+  <img src="https://render.githubusercontent.com/render/math?math=x = KR(t)X"/>
+</p>其中R(t)是t时刻相机的旋转矩阵，K是intrinsic matrix。对3D场景中的点X，设<img src="https://render.githubusercontent.com/render/math?math=(x_i,y_i),(x_j,y_j)"> 为其在第i帧和第j帧的对应点，<img src="https://render.githubusercontent.com/render/math?math=t(i,y_i),t(j,y_j)">为相机拍摄该点的时间。考虑到相机卷帘快门的影响，图像每一行的拍摄时间都不同，<img src="https://render.githubusercontent.com/render/math?math=t(i,y)=t_i %2B t_s*y/h">。其中<img src="https://render.githubusercontent.com/render/math?math=t_i">为拍摄第i帧时间，<img src="https://render.githubusercontent.com/render/math?math=t_s">为卷帘快门的时长。我们有：<p align="center">
+  <img src="https://render.githubusercontent.com/render/math?math=x_i = KR(t(i,y_i))X"/>
+</p><p align="center">
+  <img src="https://render.githubusercontent.com/render/math?math=x_j = KR(t(j,y_j))X"/>
+</p><p align="center">
+  <img src="https://render.githubusercontent.com/render/math?math=x_j = KR(t(j,y_j))R^T(t(i,y_i))K^{-1}x_j"/>
+</p>
+如果我们对相机的旋转轨迹进行平滑，得到新的旋转矩阵R'(t)，那么<img src="https://render.githubusercontent.com/render/math?math=x_i"/>和平滑后的对应点<img src="https://render.githubusercontent.com/render/math?math=x_i'"/>的关系为：
+<p align="center">
+  <img src="https://render.githubusercontent.com/render/math?math=x_i^' = KR^'(t(i,y_i^'))R^T(t(i,y_i))K^{-1}x_i"/>
+</p>
+由此可以计算平滑旋转路径后的图像。
