@@ -3,8 +3,8 @@
 [[算法介绍]]
 
 算法详解
-- [[相机calibration]]
 - [3D旋转](3D旋转)
+- [[相机calibration]]
 - [2D residual translation](2D-residual-translation)
 - [5D平滑路径](路径平滑)
 - [[卷帘快门校正]]
