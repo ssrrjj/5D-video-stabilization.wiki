@@ -1,7 +1,7 @@
 [**HOME**](Home)
 
 User Guide
-- [[Dataset Specification]]
+- [[Home]]
 - [[Exploring Datasets]]
 - [[Getting Started]]
 - [[Importing Data]]
