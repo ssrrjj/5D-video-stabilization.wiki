@@ -5,7 +5,7 @@
 算法详解
 - [3D旋转](3D旋转)
 - [[相机calibration]]
-- [2D residual translation](2D-residual-translation)
+- [2D残留平移](2D残留平移)
 - [5D平滑路径](路径平滑)
 - [[卷帘快门校正]]
 
